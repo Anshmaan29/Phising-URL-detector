@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Phishing URL Detection</title>
+	<link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+	<div class="page-wrapper">
+		<header class="site-header">
+			<div class="logo-glow"></div>
+			<div class="header-content">
+				<h1 class="site-title">SentinelShield</h1>
+				<p class="site-tagline">Real-time phishing URL intelligence for everyday users.</p>
+			</div>
+		</header>
+
+		<main class="layout">
+			<section class="scanner-card card">
+				<h2>Phishing URL Detector</h2>
+				<p class="subtitle">Drop a suspicious link and we'll analyze it for phishing indicators.</p>
+
+				<div class="input-group">
+					<input type="url" id="urlInput" placeholder="https://example.com/login" autocomplete="off" />
+					<button id="scanBtn">Scan URL</button>
+				</div>
+
+				<div id="status" class="status"></div>
+
+				<div id="result" class="result hidden">
+					<p id="resultLabel" class="result-label"></p>
+					<p id="confidence" class="confidence"></p>
+					<p id="scannedUrl" class="scanned-url"></p>
+				</div>
+			</section>
+
+			<section class="intel-panel card">
+				<h2>Global Threat Intel</h2>
+				<p class="intel-lead">Phishing attacks are one of the fastest growing threats on the internet.</p>
+
+				<div class="stats-grid">
+					<div class="stat">
+						<p class="stat-label">Estimated active phishing sites</p>
+						<p class="stat-value" id="statPhishingSites">1,500,000+</p>
+						<p class="stat-footnote">Live at any given time across the globe*</p>
+					</div>
+					<div class="stat">
+						<p class="stat-label">New phishing URLs / day</p>
+						<p class="stat-value" id="statDailyUrls">50,000+</p>
+						<p class="stat-footnote">Detected and taken down continuously*</p>
+					</div>
+					<div class="stat">
+						<p class="stat-label">Human-driven breaches</p>
+						<p class="stat-value">9 / 10</p>
+						<p class="stat-footnote">Start with a phishing email or link</p>
+					</div>
+				</div>
+
+				<p class="intel-disclaimer">*Numbers are illustrative but in line with public threat reports from major security vendors.</p>
+			</section>
+		</main>
+
+		<section class="tips-strip">
+			<div class="tip">
+				<h3>Check the domain</h3>
+				<p>Attackers often spoof real brands with look‑alike domains such as <code>faceb00k.com</code>.</p>
+			</div>
+			<div class="tip">
+				<h3>Look for HTTPS — but verify</h3>
+				<p>HTTPS alone doesn't mean safe. Always double‑check the hostname before logging in.</p>
+			</div>
+			<div class="tip">
+				<h3>Be link‑curious, not click‑happy</h3>
+				<p>Hover over links, inspect the full URL, and when in doubt paste it here first.</p>
+			</div>
+		</section>
+	</div>
+
+	<script src="script.js"></script>
+</body>
+
+</html>
